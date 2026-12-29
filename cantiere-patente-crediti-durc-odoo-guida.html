@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patente a crediti e DURC in Odoo 18: scadenze cantiere e subappaltatori sotto controllo</title>
+<meta name="description" content="Patente a crediti (minimo 15 crediti), DURC valido 120 giorni, congruità e scadenze sicurezza: come tenere sotto controllo conformità di impresa e subappaltatori in Odoo 18, con avvisi e blocco ordini ai non in regola.">
+<link rel="canonical" href="https://studioetichetta-sys.github.io/cantiere-patente-crediti-durc-odoo-guida.html">
+<meta property="og:title" content="Patente a crediti e DURC in Odoo 18">
+<meta property="og:description" content="Semaforo di conformità per ogni subappaltatore: DURC 120 giorni, patente a crediti, avvisi 90/30/7 giorni.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quanto dura il DURC?","acceptedAnswer":{"@type":"Answer","text":"Il DURC ha validità di 120 giorni dalla data di emissione. Scaduto quello, l'impresa non risulta in regola finché non viene riemesso: per questo la scadenza va monitorata prima, non scoperta a cantiere aperto."}},
+{"@type":"Question","name":"Quanti crediti servono per la patente a crediti?","acceptedAnswer":{"@type":"Answer","text":"La patente a crediti, obbligatoria dal 1 ottobre 2024 per lavorare in cantiere, richiede un minimo di 15 crediti per operare. Sotto quella soglia l'impresa non può lavorare in cantiere."}},
+{"@type":"Question","name":"Il modulo richiede il DURC o la patente per conto mio?","acceptedAnswer":{"@type":"Answer","text":"No. Registra documenti, scadenze e crediti e avvisa prima che scadano. Le richieste a INPS, INAIL e Ispettorato restano dell'impresa o del suo consulente."}},
+{"@type":"Question","name":"Cosa succede se un subappaltatore non è in regola?","acceptedAnswer":{"@type":"Answer","text":"Con il Cantiere Compliance Pack, Odoo impedisce di confermare ordini di acquisto verso un subappaltatore bloccato, finché non torna in regola oppure un responsabile sblocca scrivendo la motivazione, che resta registrata."}}
+]}
+</script>
+<style>body{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#1c2420;background:#fdfcf8}h1,h2,h3{font-family:Helvetica,Arial,sans-serif;line-height:1.25}h1{font-size:2rem}.kicker{font-family:Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:#6b5a2a}.cta{display:inline-block;background:#173f2c;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}.box{background:#f3efe2;border-left:4px solid #b08d2f;padding:14px 18px;margin:20px 0}footer{font-size:.9rem;color:#555;margin-top:48px;border-top:1px solid #ddd;padding-top:16px}</style>
+</head>
+<body>
+<p class="kicker">Studio Etichetta · Guida per chi usa Odoo 18</p>
+<h1>Patente a crediti e DURC in Odoo 18: il cantiere in regola, senza sorprese</h1>
+
+<h2>Il problema: le scadenze si moltiplicano, il controllo no</h2>
+<p>Dal <strong>1° ottobre 2024</strong> la <strong>patente a crediti</strong> è obbligatoria per lavorare in cantiere, con un minimo di <strong>15 crediti</strong> per poter operare. Il <strong>DURC</strong> scade ogni <strong>120 giorni</strong>. A questi si aggiungono congruità, SOA, e per ogni lavoratore le scadenze di formazione, visite mediche e DPI — moltiplicati per ogni subappaltatore che entra in cantiere.</p>
+<p>Il punto debole non è la norma, è il monitoraggio: documenti in cartelle condivise, scadenze segnate su un calendario personale, il DURC del subappaltatore che scade il venerdì e si scopre il lunedì a cantiere aperto, con la squadra ferma e il committente che chiede le evidenze. Scoprire un DURC scaduto a lavori iniziati significa fermarsi — o peggio, non fermarsi.</p>
+
+<h2>Cosa va tenuto sotto controllo, in pratica</h2>
+<ul>
+<li><strong>Per ogni impresa</strong> (la tua e ogni subappaltatore): patente a crediti e crediti residui rispetto alla soglia dei 15, DURC con data di scadenza (emissione + 120 giorni), congruità, SOA.</li>
+<li><strong>Per ogni lavoratore</strong>: formazione, visite mediche, DPI, con le rispettive scadenze.</li>
+<li><strong>Avvisi prima, non dopo</strong>: un promemoria a 90, 30 e 7 giorni dalla scadenza lascia il tempo di rinnovare; uno a scadenza passata serve solo a certificare il problema.</li>
+<li><strong>Un blocco operativo</strong>: se un subappaltatore non è in regola, l'ordine di acquisto verso di lui non dovrebbe partire per inerzia.</li>
+<li><strong>Evidenze esportabili</strong> da mostrare a committente, direzione lavori o consulente, senza ricostruirle a mano.</li>
+</ul>
+
+<div class="box"><strong>Esempio pratico.</strong> Il DURC di un subappaltatore elettrico è stato emesso il 10 gennaio: scade il 10 maggio. Con avvisi a 90/30/7 giorni, a metà aprile qualcuno sa già che va rinnovato e lo chiede all'impresa. Senza, lo scopre chi verifica i documenti il giorno dell'ingresso in cantiere — con l'impianto da iniziare e l'alternativa di rimandare tutto.</div>
+
+<h2>La soluzione: il semaforo di conformità dentro Odoo</h2>
+<p>Il <strong>Cantiere Compliance Pack per Odoo 18</strong> porta questo controllo nel gestionale:</p>
+<ul>
+<li><strong>Registro subappaltatori</strong> con DURC e scadenza calcolata in automatico a 120 giorni.</li>
+<li><strong>Patente a crediti</strong>: crediti registrati e controllo della soglia minima di 15.</li>
+<li><strong>Congruità e SOA</strong> archiviate per impresa, con le evidenze allegate.</li>
+<li><strong>Semaforo di conformità</strong>: conforme, in scadenza, bloccato — a colpo d'occhio.</li>
+<li><strong>Scadenze sicurezza dei lavoratori</strong> (formazione, visite, DPI) con avvisi a 90, 30 e 7 giorni.</li>
+<li><strong>Blocco ordini di acquisto</strong> verso subappaltatori bloccati, con sblocco motivato e registrato.</li>
+<li><strong>Export evidenze in CSV</strong> per committente, direzione lavori o consulente.</li>
+<li>Vale anche per la tua impresa e i tuoi lavoratori, non solo per i subappaltatori. Odoo 18, prezzo una tantum.</li>
+</ul>
+<p><a class="cta" href="https://apps.odoo.com/apps/modules/18.0/cantiere_compliance_pack?utm_source=github-pages&amp;utm_medium=seo&amp;utm_campaign=cantiere-patente-crediti-durc-odoo-guida">Vedi Cantiere Compliance Pack su Odoo Apps — 249 € una tantum</a></p>
+
+<h2>Limiti onesti, prima dell'acquisto</h2>
+<ul>
+<li>Il modulo <strong>non richiede</strong> DURC o patente per conto tuo: registra, calcola scadenze e avvisa. Le richieste a INPS, INAIL e Ispettorato restano tue o del tuo consulente.</li>
+<li>Non sostituisce l'<strong>RSPP</strong> né il consulente per la sicurezza, e non lo dichiara: è uno strumento di controllo scadenze e conformità documentale.</li>
+<li>Registra i crediti che inserisci: se una decurtazione non viene registrata, il semaforo non la sa. La disciplina di aggiornamento resta tua.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Quanto dura il DURC?</h3>
+<p>120 giorni dalla data di emissione. Il modulo calcola la scadenza in automatico e avvisa prima che arrivi.</p>
+<h3>Quanti crediti servono per lavorare in cantiere?</h3>
+<p>Un minimo di 15 crediti sulla patente a crediti, obbligatoria dal 1° ottobre 2024. Il modulo segnala chi scende sotto soglia.</p>
+<h3>Cosa succede se un subappaltatore è bloccato?</h3>
+<p>Odoo impedisce di confermare ordini di acquisto verso di lui finché non torna in regola, oppure finché un responsabile non sblocca scrivendo la motivazione, che resta registrata.</p>
+<h3>Vale anche per la mia impresa?</h3>
+<p>Sì: patente, DURC e scadenze si registrano anche per la tua azienda e i tuoi lavoratori.</p>
+<h3>Domande prima dell'acquisto?</h3>
+<p>Scrivi a <a href="mailto:studioetichetta@gmail.com">studioetichetta@gmail.com</a>. Pagina prodotto: <a href="https://studioetichetta-sys.github.io/cantiere-odoo.html">studioetichetta-sys.github.io/cantiere-odoo.html</a></p>
+
+<footer>
+<p><strong>Disclaimer:</strong> questa guida è informazione generale, non consulenza legale o in materia di sicurezza sul lavoro. Norme, soglie e procedure cambiano: verifica sempre le fonti ufficiali (INPS, INAIL, Ispettorato Nazionale del Lavoro) e il tuo consulente. Studio Etichetta — moduli Odoo per adempimenti italiani ed europei.</p>
+</footer>
+</body>
+</html>

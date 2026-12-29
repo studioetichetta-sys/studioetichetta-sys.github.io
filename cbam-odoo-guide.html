@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBAM in Odoo 18: Track the 50-Tonne Threshold and Prepare Your Declaration Data</title>
+<meta name="description" content="Importing steel, aluminium, cement or fertilisers into the EU? How to track CBAM tonnage against the 50 t/year exemption threshold in Odoo 18, collect supplier emissions and export declaration-ready data.">
+<link rel="canonical" href="https://studioetichetta-sys.github.io/cbam-odoo-guide.html">
+<meta property="og:title" content="CBAM in Odoo 18: Track the 50-Tonne Threshold">
+<meta property="og:description" content="A practical guide to CBAM import records, the 50 t exemption threshold and supplier emissions data — inside Odoo 18.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is the CBAM 50-tonne threshold?","acceptedAnswer":{"@type":"Answer","text":"It is an annual mass-based exemption threshold: importers below 50 tonnes per year of covered goods may be exempt from the main CBAM obligations, subject to the conditions in the current regulation. Always verify your position with official sources or your customs adviser."}},
+{"@type":"Question","name":"Does the Odoo module submit the CBAM declaration for me?","acceptedAnswer":{"@type":"Answer","text":"No. It records imports, tracks tonnage against the threshold, stores supplier emissions data and exports ordered CSV data. Submission and legal responsibility remain with you or your adviser."}},
+{"@type":"Question","name":"What happens if I exceed 50 tonnes during the year?","acceptedAnswer":{"@type":"Answer","text":"The module flags that the annual total has passed the threshold, so you know you have entered the ordinary regime and can organise authorisation, data collection and deadlines in time."}},
+{"@type":"Question","name":"Which Odoo versions are supported?","acceptedAnswer":{"@type":"Answer","text":"Odoo 18, Community and Enterprise."}}
+]}
+</script>
+<style>body{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#1c2420;background:#fdfcf8}h1,h2,h3{font-family:Helvetica,Arial,sans-serif;line-height:1.25}h1{font-size:2rem}.kicker{font-family:Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:#6b5a2a}.cta{display:inline-block;background:#173f2c;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}.box{background:#f3efe2;border-left:4px solid #b08d2f;padding:14px 18px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;text-align:left}footer{font-size:.9rem;color:#555;margin-top:48px;border-top:1px solid #ddd;padding-top:16px}</style>
+</head>
+<body>
+<p class="kicker">Studio Etichetta · Guide for Odoo 18 users</p>
+<h1>CBAM in Odoo 18: track the 50-tonne threshold before it tracks you</h1>
+<p><em>Versione italiana in fondo alla pagina. · Italian version at the bottom of this page.</em></p>
+
+<h2>The problem: the threshold is annual, your spreadsheets are not</h2>
+<p>Since 2026 CBAM (the EU Carbon Border Adjustment Mechanism) is in its definitive phase. If you import covered goods — such as steel, aluminium, cement or fertilisers — from outside the EU, two questions follow you all year: <strong>how many tonnes have I imported so far?</strong> and <strong>am I still below the 50-tonne annual exemption threshold?</strong></p>
+<p>Most small importers answer these questions with a spreadsheet maintained by whoever has time. That works until it doesn't: a shipment recorded twice, a return never deducted, a new colleague who files customs documents in a different folder. The typical failure is not dishonesty — it is discovering in December that you crossed the threshold in September.</p>
+<p>Crossing the threshold is not a catastrophe, but it changes your obligations: authorisation, emissions data from suppliers, and the annual declaration. All of that is manageable if you know early, and painful if you find out late.</p>
+
+<h2>What you actually need to keep under control</h2>
+<ol>
+<li><strong>A single import register</strong> — every covered import with goods, customs code, quantity in tonnes, country of origin and supplier, recorded once, in one place.</li>
+<li><strong>A running annual total</strong> compared against the 50 t threshold, visible at any moment, not reconstructed at year-end.</li>
+<li><strong>Supplier emissions data</strong> collected during the year, with the supporting evidence attached — not chased from suppliers the week before the declaration.</li>
+<li><strong>An ordered export</strong> of the numbers, so whoever prepares the declaration works from data, not from re-typed PDFs.</li>
+</ol>
+
+<div class="box"><strong>Worked example.</strong> You import steel profiles in four shipments: 12 t in February, 15 t in May, 14 t in August, 11 t in November. After August you are at 41 t — still exempt, but one ordinary shipment away from the threshold. With a running total you see this in August and can decide: bring the November order forward, split it, or prepare for the ordinary regime. Without one, you learn in November that you are at 52 t and the clock is already running.</div>
+
+<h2>The solution: keep the register where your purchases already live</h2>
+<p>If your purchasing already runs in Odoo, the import register belongs in Odoo too — next to the purchase orders, not in a file on someone's desktop. That is what the <strong>CBAM Declaration Pack for Odoo 18</strong> does:</p>
+<ul>
+<li><strong>Import register inside Odoo</strong>, linked to your purchasing data: goods, code, quantity, country of origin, supplier.</li>
+<li><strong>Real-time 50 t/year threshold control</strong>, with a warning as you approach it and a clear flag when you pass it.</li>
+<li><strong>Supplier emissions archive</strong>: emissions data per supplier and goods, with evidence files attached.</li>
+<li><strong>CSV export for the declaration</strong>: the numbers ordered the way you need them to compile the annual declaration.</li>
+<li>Works on <strong>Odoo 18, Community and Enterprise</strong>. One-time price, no monthly fee from us.</li>
+</ul>
+<p><a class="cta" href="https://apps.odoo.com/apps/modules/18.0/cbam_declaration_pack?utm_source=github-pages&amp;utm_medium=seo&amp;utm_campaign=cbam-odoo-guide">See CBAM Declaration Pack on Odoo Apps — €349 one-time</a></p>
+
+<h2>Honest limits, before you buy</h2>
+<ul>
+<li>The module <strong>does not submit</strong> anything to the CBAM registry. It prepares and orders the numbers; submission and responsibility stay with you or your adviser.</li>
+<li>It is <strong>not legal or customs advice</strong>. Whether your goods are covered, and how the threshold applies to your case, is a question for official sources and your customs adviser.</li>
+<li>It only knows what you record. If an import never enters Odoo, it never enters the total — the register discipline is still yours.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>What is the CBAM 50-tonne threshold?</h3>
+<p>An annual mass-based exemption threshold: importers below 50 tonnes per year of covered goods may be exempt from the main CBAM obligations, under the conditions in the current regulation. Verify your specific position with official sources or your customs adviser.</p>
+<h3>Does the module submit the declaration for me?</h3>
+<p>No. It records, tracks, archives and exports. Submission remains yours.</p>
+<h3>What happens if I exceed 50 tonnes mid-year?</h3>
+<p>The module flags it as soon as the annual total passes the threshold, so you can organise authorisation and data collection in time instead of discovering it at year-end.</p>
+<h3>Do I need to change my Odoo?</h3>
+<p>No. It installs as a normal Odoo 18 module and works on your purchasing data.</p>
+<h3>Questions before buying?</h3>
+<p>Write to <a href="mailto:studioetichetta@gmail.com">studioetichetta@gmail.com</a> — a human answers.</p>
+
+<hr>
+<h2 lang="it">CBAM in Odoo 18: la soglia delle 50 tonnellate sotto controllo (versione italiana)</h2>
+<div lang="it">
+<p>Dal 2026 il CBAM è nella fase definitiva. Chi importa da fuori UE merci coperte — acciaio, alluminio, cemento, fertilizzanti — deve sapere in ogni momento dell'anno quante tonnellate ha importato e se resta sotto la <strong>soglia di esenzione di 50 tonnellate l'anno</strong>. Con fogli Excel sparsi tra acquisti e dogana, il rischio tipico è scoprire a dicembre di aver superato la soglia a settembre.</p>
+<p>Servono quattro cose: un registro importazioni unico, il totale annuo sempre visibile rispetto alla soglia, i dati di emissione dei fornitori raccolti durante l'anno con le evidenze allegate, e un export ordinato per compilare la dichiarazione annuale.</p>
+<p>Il <strong>CBAM Declaration Pack per Odoo 18</strong> fa esattamente questo dentro Odoo: registro collegato agli acquisti, controllo soglia 50 t in tempo reale con avvisi, archivio emissioni fornitori, export CSV per la dichiarazione. Funziona su Odoo 18 Community ed Enterprise, 349 € una tantum, nessun canone mensile da parte nostra.</p>
+<p><strong>Limiti onesti:</strong> il modulo non invia la dichiarazione al registro CBAM e non è un parere legale o doganale. Prepara e ordina i numeri; invio e responsabilità restano tuoi o del tuo consulente. Registra solo ciò che inserisci in Odoo.</p>
+<p><a class="cta" href="https://apps.odoo.com/apps/modules/18.0/cbam_declaration_pack?utm_source=github-pages&amp;utm_medium=seo&amp;utm_campaign=cbam-odoo-guide-it">Vedi il modulo su Odoo Apps — 349 € una tantum</a></p>
+<p>Domande prima dell'acquisto: <a href="mailto:studioetichetta@gmail.com">studioetichetta@gmail.com</a>. Pagina prodotto: <a href="https://studioetichetta-sys.github.io/cbam-odoo.html">studioetichetta-sys.github.io/cbam-odoo.html</a></p>
+</div>
+
+<footer>
+<p><strong>Disclaimer:</strong> This guide is general information, not legal, tax or customs advice. CBAM rules, thresholds and deadlines change; always check the current official regulation and consult your adviser for your specific case. Studio Etichetta — Odoo modules for Italian and European compliance tasks.</p>
+</footer>
+</body>
+</html>

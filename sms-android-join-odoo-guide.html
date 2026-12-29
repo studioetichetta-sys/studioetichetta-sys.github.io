@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send SMS from Odoo 18 via Your Android Phone (Join) — No SMS Credits</title>
+<meta name="description" content="Odoo SMS credits cost per message. How to send transactional SMS from Odoo 18 through your own Android phone and SIM using Join: setup, honest limits, delivery confirmation, fair use and when credits are still the better choice.">
+<link rel="canonical" href="https://studioetichetta-sys.github.io/sms-android-join-odoo-guide.html">
+<meta property="og:title" content="SMS from Odoo 18 via Your Android Phone — No Credits">
+<meta property="og:description" content="Send SMS from your own number and SIM through Join. Setup, costs and honest limits.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How much do Odoo SMS credits cost?","acceptedAnswer":{"@type":"Answer","text":"Odoo sells SMS credits per message, with prices varying by destination country; in Italy the cost is roughly 10.7 euro cents per SMS. For a few hundred messages a month that adds up, which is why some businesses look at sending through their own phone and SIM instead."}},
+{"@type":"Question","name":"Can Odoo send SMS through my Android phone?","acceptedAnswer":{"@type":"Answer","text":"Yes, with a module that hands the message to the Join app on your Android phone, which sends it from your own SIM and number. The phone must stay on, charged and connected."}},
+{"@type":"Question","name":"Do I get delivery confirmation?","acceptedAnswer":{"@type":"Answer","text":"No carrier delivery confirmation: you see that Join accepted the message, not that the recipient's phone received it. For critical messages where proof of delivery matters, a credit-based gateway is the better tool."}},
+{"@type":"Question","name":"Is this suitable for marketing campaigns?","acceptedAnswer":{"@type":"Answer","text":"No. It is designed for transactional messages to your own customers, such as order updates and appointment reminders. Bulk marketing through a personal SIM risks carrier fair-use limits and number blocking, and consent and opt-out rules still apply."}}
+]}
+</script>
+<style>body{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#1c2420;background:#fdfcf8}h1,h2,h3{font-family:Helvetica,Arial,sans-serif;line-height:1.25}h1{font-size:2rem}.kicker{font-family:Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:#6b5a2a}.cta{display:inline-block;background:#173f2c;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}.box{background:#f3efe2;border-left:4px solid #b08d2f;padding:14px 18px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;text-align:left}footer{font-size:.9rem;color:#555;margin-top:48px;border-top:1px solid #ddd;padding-top:16px}</style>
+</head>
+<body>
+<p class="kicker">Studio Etichetta · Guide for Odoo 18 users</p>
+<h1>Send SMS from Odoo 18 via your Android phone — no SMS credits</h1>
+
+<h2>The problem: small volumes, per-message prices</h2>
+<p>Odoo's built-in SMS works well, but it runs on purchased credits, priced per message and per destination country — in Italy roughly <strong>10.7 euro cents per SMS</strong>. For a business sending order confirmations, delivery updates or appointment reminders, the maths is simple and slightly annoying:</p>
+<table>
+<tr><th>Volume</th><th>Credit cost / month (at ~€0.107)</th><th>Credit cost / year</th></tr>
+<tr><td>100 SMS/month</td><td>~€10.70</td><td>~€128</td></tr>
+<tr><td>300 SMS/month</td><td>~€32.10</td><td>~€385</td></tr>
+<tr><td>1,000 SMS/month</td><td>~€107</td><td>~€1,284</td></tr>
+</table>
+<p>If you already pay for a business mobile plan with SMS included, you are effectively paying twice: once for the plan, once per message. And your customers receive texts from a generic sender instead of the number they already know and can reply to.</p>
+
+<h2>The alternative: your phone is the gateway</h2>
+<p><a href="https://joaoapps.com/join/">Join</a> is an Android app (by joaoapps, one-time purchase, not included in the module price) that lets other software ask your phone to send an SMS. The <strong>SMS Android Join module for Odoo 18</strong> connects Odoo to Join, so messages composed in Odoo go out from <strong>your own SIM and your own number</strong> — customers can simply reply.</p>
+<ul>
+<li><strong>Zero Odoo SMS credits</strong>: messages use your mobile plan.</li>
+<li><strong>Your number as sender</strong>, recognisable and replyable.</li>
+<li>Send from partner, sales order and calendar contexts, with templates and a send log in Odoo.</li>
+<li>One-time module price, no monthly fee from us.</li>
+</ul>
+<p><a class="cta" href="https://apps.odoo.com/apps/modules/18.0/sms_android_join?utm_source=github-pages&amp;utm_medium=seo&amp;utm_campaign=sms-android-join-odoo-guide">See SMS Android Join on Odoo Apps — €99 one-time</a></p>
+
+<div class="box"><strong>Break-even, honestly.</strong> At ~€0.107 per credit SMS, the €99 module pays for itself after roughly 925 messages — about 3 months at 300 SMS/month, about 9 months at 100/month. Below ~50 messages a month, credits are simpler and probably cheaper. We would rather tell you that here than after the purchase.</div>
+
+<h2>Honest limits — read these before buying</h2>
+<ul>
+<li><strong>The phone must stay on</strong>, charged, with signal and data/Wi-Fi. If it is off or in a drawer with a flat battery, messages wait or fail.</li>
+<li><strong>No carrier delivery confirmation.</strong> You see that Join accepted the message, not proof the recipient received it.</li>
+<li><strong>Transactional use only.</strong> This is for messages to your own customers (orders, appointments, reminders). Bulk marketing through a personal SIM risks carrier fair-use limits and your number being blocked — and consent/opt-out rules apply regardless of the channel.</li>
+<li><strong>Join is a separate purchase</strong> (one-time, from joaoapps) and is not included. We are not affiliated with joaoapps or Odoo S.A.</li>
+<li>Not for Odoo Online: you need an Odoo 18 where you can install third-party modules (self-hosted or Odoo.sh).</li>
+</ul>
+
+<h2>When credits are still the right choice</h2>
+<p>High volumes, marketing campaigns, sender-ID branding, delivery receipts, or messages that absolutely must go out at 3 a.m. while your phone is off: buy credits or use a proper gateway. The Android route fits small, steady transactional volumes where your own number is an advantage, not a limitation.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>How much do Odoo SMS credits cost?</h3>
+<p>Per message, varying by destination; roughly 10.7 euro cents per SMS in Italy. Check Odoo's current pricing for your country.</p>
+<h3>Do I get delivery confirmation?</h3>
+<p>No — only confirmation that Join accepted the message. No carrier delivery receipt.</p>
+<h3>Can customers reply?</h3>
+<p>Yes: messages come from your real number, so replies land on your phone like any normal SMS conversation.</p>
+<h3>Is it for marketing?</h3>
+<p>No. Transactional messages to your own customers only; respect consent and opt-out rules, and your carrier's fair-use terms.</p>
+<h3>Questions before buying?</h3>
+<p>Write to <a href="mailto:studioetichetta@gmail.com">studioetichetta@gmail.com</a>. Product page: <a href="https://studioetichetta-sys.github.io/sms-odoo.html">studioetichetta-sys.github.io/sms-odoo.html</a></p>
+
+<footer>
+<p><strong>Disclaimer:</strong> general information, not legal advice. SMS consent, privacy and carrier fair-use rules vary by country and plan; check yours. Prices mentioned are indicative and change over time. Studio Etichetta — Odoo modules for Italian and European compliance tasks.</p>
+</footer>
+</body>
+</html>

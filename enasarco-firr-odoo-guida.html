@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ENASARCO e FIRR in Odoo 18: contributi agenti, massimali 2026 e scaglioni AEC</title>
+<meta name="description" content="Come calcolare contributi ENASARCO (17%) e accantonamento FIRR per agenti di commercio in Odoo 18: massimali e minimali 2026, integrazione del minimale, scaglioni FIRR commercio/artigianato raddoppiati dal 2026.">
+<link rel="canonical" href="https://studioetichetta-sys.github.io/enasarco-firr-odoo-guida.html">
+<meta property="og:title" content="ENASARCO e FIRR in Odoo 18: contributi agenti senza Excel">
+<meta property="og:description" content="Massimali 2026, minimali, scaglioni FIRR per AEC: la distinta trimestrale calcolata dentro Odoo.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Quali sono i massimali ENASARCO 2026?","acceptedAnswer":{"@type":"Answer","text":"Per il 2026 i massimali impostati nel modulo sono 45.717 euro per l'agente monomandatario e 30.478 euro per il plurimandatario; i minimali sono 1.026 euro e 515 euro. Verifica sempre i valori vigenti sulle fonti ufficiali ENASARCO."}},
+{"@type":"Question","name":"Come si calcola il contributo ENASARCO?","acceptedAnswer":{"@type":"Answer","text":"L'aliquota è il 17% delle provvigioni: 8,5% a carico dell'agente e 8,5% a carico del preponente, entro il massimale annuo e con integrazione del minimale a carico del preponente se il contributo calcolato è inferiore."}},
+{"@type":"Question","name":"Il modulo versa i contributi a ENASARCO?","acceptedAnswer":{"@type":"Answer","text":"No. Calcola importi e distinte trimestrali esportabili; versamento e adempimenti verso la Fondazione restano dell'azienda o del consulente del lavoro."}},
+{"@type":"Question","name":"Gli scaglioni FIRR 2026 commercio e artigianato sono aggiornati?","acceptedAnswer":{"@type":"Answer","text":"Sì: scegliendo l'AEC sull'agente, gli scaglioni si impostano in automatico, inclusi quelli commercio/artigianato raddoppiati dal 1 gennaio 2026. I parametri restano modificabili."}}
+]}
+</script>
+<style>body{font-family:Georgia,serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.65;color:#1c2420;background:#fdfcf8}h1,h2,h3{font-family:Helvetica,Arial,sans-serif;line-height:1.25}h1{font-size:2rem}.kicker{font-family:Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:#6b5a2a}.cta{display:inline-block;background:#173f2c;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font-family:Helvetica,Arial,sans-serif}.box{background:#f3efe2;border-left:4px solid #b08d2f;padding:14px 18px;margin:20px 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:8px;text-align:left}footer{font-size:.9rem;color:#555;margin-top:48px;border-top:1px solid #ddd;padding-top:16px}</style>
+</head>
+<body>
+<p class="kicker">Studio Etichetta · Guida per chi usa Odoo 18</p>
+<h1>ENASARCO e FIRR in Odoo 18: contributi agenti senza fogli Excel</h1>
+
+<h2>Il problema: il calcolo vive fuori dal gestionale</h2>
+<p>Chi ha agenti di commercio conosce il rito trimestrale: esportare le provvigioni da Odoo, incollarle in un foglio Excel, applicare l'aliquota ENASARCO del <strong>17%</strong> (8,5% agente + 8,5% preponente), controllare che il totale annuo non superi il <strong>massimale</strong>, integrare il <strong>minimale</strong> se il contributo è troppo basso, e poi calcolare l'accantonamento <strong>FIRR</strong> con gli scaglioni del giusto AEC.</p>
+<p>Ogni passaggio è un'occasione di errore silenzioso: massimali diversi per monomandatari e plurimandatari, minimali da integrare a carico del preponente, scaglioni FIRR che cambiano per accordo economico collettivo — e che per <strong>commercio e artigianato dal 1° gennaio 2026 sono raddoppiati</strong>. Un errore di scaglione non si vede subito: si scopre a fine anno, sui conguagli, quando correggere costa tempo e credibilità con l'agente.</p>
+
+<h2>I parametri 2026 da tenere d'occhio</h2>
+<table>
+<tr><th>Parametro 2026</th><th>Monomandatario</th><th>Plurimandatario</th></tr>
+<tr><td>Massimale annuo</td><td>45.717 €</td><td>30.478 €</td></tr>
+<tr><td>Minimale annuo</td><td>1.026 €</td><td>515 €</td></tr>
+<tr><td>Aliquota ENASARCO</td><td colspan="2">17% (8,5% agente + 8,5% preponente)</td></tr>
+</table>
+<p><em>Valori impostati nel modulo per il 2026; verifica sempre quelli vigenti sulle fonti ufficiali ENASARCO prima di versare.</em></p>
+
+<div class="box"><strong>Esempio pratico.</strong> Un agente plurimandatario matura 60.000 € di provvigioni nell'anno. Il 17% sarebbe 10.200 €, ma il contributo si calcola solo fino al massimale di 30.478 €: contributo annuo 5.181,26 €, metà a carico dell'agente e metà del preponente. Se invece un agente matura provvigioni basse e il 17% resta sotto il minimale di 515 €, la differenza va integrata dal preponente. Sono esattamente i due casi che un foglio Excel gestisce male se nessuno aggiorna le formule a gennaio.</div>
+
+<h2>La soluzione: il calcolo dentro Odoo, dove stanno le provvigioni</h2>
+<p>Il modulo <strong>ENASARCO &amp; FIRR Evidence Pack per Odoo 18</strong> calcola tutto sulle provvigioni già registrate in Odoo:</p>
+<ul>
+<li><strong>Contributi ENASARCO al 17%</strong> con ripartizione agente/preponente.</li>
+<li><strong>Massimali e minimali 2026 già impostati</strong>, distinti per monomandatari e plurimandatari.</li>
+<li><strong>Integrazione del minimale</strong> calcolata correttamente a carico del preponente.</li>
+<li><strong>FIRR per AEC</strong>: scegli l'accordo economico collettivo sull'agente e gli scaglioni si impostano da soli, inclusi commercio/artigianato 2026 raddoppiati. Parametri modificabili se il tuo accordo prevede altro.</li>
+<li><strong>Distinte ed evidenze trimestrali esportabili</strong>, pronte da dare al commercialista o al consulente del lavoro.</li>
+<li>Odoo 18, prezzo una tantum, nessun canone mensile da parte nostra.</li>
+</ul>
+<p><a class="cta" href="https://apps.odoo.com/apps/modules/18.0/enasarco_firr_pack?utm_source=github-pages&amp;utm_medium=seo&amp;utm_campaign=enasarco-firr-odoo-guida">Vedi ENASARCO &amp; FIRR Evidence Pack su Odoo Apps — 249 € una tantum</a></p>
+
+<h2>Limiti onesti, prima dell'acquisto</h2>
+<ul>
+<li>Il modulo <strong>non versa</strong> i contributi e non sostituisce gli adempimenti verso la Fondazione ENASARCO: calcola importi e distinte.</li>
+<li>Non è <strong>consulenza fiscale o del lavoro</strong>: i parametri 2026 sono impostati, la verifica finale spetta al tuo consulente.</li>
+<li>Calcola sulle provvigioni registrate in Odoo: se una provvigione non è nel gestionale, non è nel calcolo.</li>
+</ul>
+
+<h2>Domande frequenti</h2>
+<h3>Quali sono i massimali ENASARCO 2026?</h3>
+<p>45.717 € per il monomandatario e 30.478 € per il plurimandatario; minimali 1.026 € e 515 €. Verifica sempre i valori vigenti sulle fonti ufficiali.</p>
+<h3>Gli scaglioni FIRR sono quelli giusti per il mio AEC?</h3>
+<p>Il modulo include gli AEC principali con le soglie aggiornate, commercio/artigianato 2026 comprese, applicati scegliendo l'accordo sull'agente. I parametri restano modificabili.</p>
+<h3>Funziona con monomandatari e plurimandatari?</h3>
+<p>Sì, con massimali e minimali distinti per le due tipologie.</p>
+<h3>Il modulo versa i contributi?</h3>
+<p>No: calcola e produce le distinte. Versamento e adempimenti restano tuoi o del consulente del lavoro.</p>
+<h3>Domande prima dell'acquisto?</h3>
+<p>Scrivi a <a href="mailto:studioetichetta@gmail.com">studioetichetta@gmail.com</a>. Pagina prodotto: <a href="https://studioetichetta-sys.github.io/enasarco-odoo.html">studioetichetta-sys.github.io/enasarco-odoo.html</a></p>
+
+<footer>
+<p><strong>Disclaimer:</strong> questa guida è informazione generale, non consulenza legale, fiscale o del lavoro. Aliquote, massimali, minimali e scaglioni cambiano: verifica sempre i valori vigenti sulle fonti ufficiali ENASARCO e con il tuo consulente. Studio Etichetta — moduli Odoo per adempimenti italiani ed europei.</p>
+</footer>
+</body>
+</html>
