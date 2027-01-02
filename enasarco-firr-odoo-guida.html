@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ENASARCO e FIRR in Odoo 18: contributi agenti, massimali 2026 e scaglioni AEC</title>
-<meta name="description" content="Come calcolare contributi ENASARCO (17%) e accantonamento FIRR per agenti di commercio in Odoo 18: massimali e minimali 2026, integrazione del minimale, scaglioni FIRR commercio/artigianato raddoppiati dal 2026.">
+<title>ENASARCO e FIRR 2027 in Odoo 18: aliquota 17%, massimali e scadenze</title>
+<meta name="description" content="ENASARCO e FIRR 2027 per agenti di commercio in Odoo 18: aliquota 17%, massimali e minimali 2027 non ancora pubblicati, valori 2026 per il quarto trimestre, FIRR in scadenza il 31 marzo 2027.">
 <link rel="canonical" href="https://studioetichetta-sys.github.io/enasarco-firr-odoo-guida.html">
 <meta property="og:title" content="ENASARCO e FIRR in Odoo 18: contributi agenti senza Excel">
-<meta property="og:description" content="Massimali 2026, minimali, scaglioni FIRR per AEC: la distinta trimestrale calcolata dentro Odoo.">
+<meta property="og:description" content="Aliquota 17%, massimali 2027 in attesa di pubblicazione e scaglioni FIRR per AEC: la distinta calcolata dentro Odoo.">
 <meta property="og:type" content="article">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Quali sono i massimali ENASARCO 2026?","acceptedAnswer":{"@type":"Answer","text":"Per il 2026 i massimali impostati nel modulo sono 45.717 euro per l'agente monomandatario e 30.478 euro per il plurimandatario; i minimali sono 1.026 euro e 515 euro. Verifica sempre i valori vigenti sulle fonti ufficiali ENASARCO."}},
+{"@type":"Question","name":"Quali sono i massimali ENASARCO 2027?","acceptedAnswer":{"@type":"Answer","text":"Al 1 gennaio 2027 i massimali e minimali 2027 non risultano ancora pubblicati. Per il quarto trimestre 2026 restano i valori 2026: massimali 45.717 euro monomandatario e 30.478 euro plurimandatario, minimali 1.026 euro e 515 euro. Verifica sempre i valori vigenti sulle fonti ufficiali ENASARCO."}},
 {"@type":"Question","name":"Come si calcola il contributo ENASARCO?","acceptedAnswer":{"@type":"Answer","text":"L'aliquota è il 17% delle provvigioni: 8,5% a carico dell'agente e 8,5% a carico del preponente, entro il massimale annuo e con integrazione del minimale a carico del preponente se il contributo calcolato è inferiore."}},
 {"@type":"Question","name":"Il modulo versa i contributi a ENASARCO?","acceptedAnswer":{"@type":"Answer","text":"No. Calcola importi e distinte trimestrali esportabili; versamento e adempimenti verso la Fondazione restano dell'azienda o del consulente del lavoro."}},
 {"@type":"Question","name":"Gli scaglioni FIRR 2026 commercio e artigianato sono aggiornati?","acceptedAnswer":{"@type":"Answer","text":"Sì: scegliendo l'AEC sull'agente, gli scaglioni si impostano in automatico, inclusi quelli commercio/artigianato raddoppiati dal 1 gennaio 2026. I parametri restano modificabili."}}
@@ -21,13 +21,17 @@
 </head>
 <body>
 <p class="kicker">Studio Etichetta · Guida per chi usa Odoo 18</p>
-<h1>ENASARCO e FIRR in Odoo 18: contributi agenti senza fogli Excel</h1>
+<h1>ENASARCO e FIRR 2027 in Odoo 18: contributi agenti senza fogli Excel</h1>
+<p><em>Aggiornato il 1° gennaio 2027.</em></p>
+<h2>Cosa cambia nel 2027, e cosa non è ancora uscito</h2>
+<p>L'aliquota ordinaria resta il <strong>17%</strong> delle provvigioni, 8,5% a carico dell'agente e 8,5% a carico del preponente: a fine dicembre 2026 non risultavano modifiche annunciate per il 2027. <strong>Massimali e minimali 2027 non risultano invece ancora pubblicati</strong>: negli anni scorsi i nuovi importi sono arrivati a febbraio, quindi chi oggi presenta una cifra 2027 come definitiva va controllato sulla fonte. Per il versamento del <strong>quarto trimestre 2026, in scadenza a febbraio 2027</strong>, valgono i valori 2026 qui sotto.</p>
+<p>La scadenza da segnare è un'altra: il <strong>31 marzo 2027 si versa il FIRR sulle provvigioni 2026</strong>, e per l'AEC commercio è il primo versamento con gli scaglioni nuovi dell'accordo 2025, raddoppiati rispetto ai precedenti. Nel modulo i parametri sono modificabili: quando ENASARCO pubblica i valori 2027, si aggiornano in un punto solo invece di inseguire le formule di un foglio Excel.</p>
 
 <h2>Il problema: il calcolo vive fuori dal gestionale</h2>
 <p>Chi ha agenti di commercio conosce il rito trimestrale: esportare le provvigioni da Odoo, incollarle in un foglio Excel, applicare l'aliquota ENASARCO del <strong>17%</strong> (8,5% agente + 8,5% preponente), controllare che il totale annuo non superi il <strong>massimale</strong>, integrare il <strong>minimale</strong> se il contributo è troppo basso, e poi calcolare l'accantonamento <strong>FIRR</strong> con gli scaglioni del giusto AEC.</p>
 <p>Ogni passaggio è un'occasione di errore silenzioso: massimali diversi per monomandatari e plurimandatari, minimali da integrare a carico del preponente, scaglioni FIRR che cambiano per accordo economico collettivo — e che per <strong>commercio e artigianato dal 1° gennaio 2026 sono raddoppiati</strong>. Un errore di scaglione non si vede subito: si scopre a fine anno, sui conguagli, quando correggere costa tempo e credibilità con l'agente.</p>
 
-<h2>I parametri 2026 da tenere d'occhio</h2>
+<h2>I parametri 2026, validi per il quarto trimestre da versare a febbraio 2027</h2>
 <table>
 <tr><th>Parametro 2026</th><th>Monomandatario</th><th>Plurimandatario</th></tr>
 <tr><td>Massimale annuo</td><td>45.717 €</td><td>30.478 €</td></tr>
@@ -42,7 +46,7 @@
 <p>Il modulo <strong>ENASARCO &amp; FIRR Evidence Pack per Odoo 18</strong> calcola tutto sulle provvigioni già registrate in Odoo:</p>
 <ul>
 <li><strong>Contributi ENASARCO al 17%</strong> con ripartizione agente/preponente.</li>
-<li><strong>Massimali e minimali 2026 già impostati</strong>, distinti per monomandatari e plurimandatari.</li>
+<li><strong>Massimali e minimali già impostati e modificabili</strong>, distinti per monomandatari e plurimandatari: valori 2026 precaricati, aggiornabili appena escono quelli 2027.</li>
 <li><strong>Integrazione del minimale</strong> calcolata correttamente a carico del preponente.</li>
 <li><strong>FIRR per AEC</strong>: scegli l'accordo economico collettivo sull'agente e gli scaglioni si impostano da soli, inclusi commercio/artigianato 2026 raddoppiati. Parametri modificabili se il tuo accordo prevede altro.</li>
 <li><strong>Distinte ed evidenze trimestrali esportabili</strong>, pronte da dare al commercialista o al consulente del lavoro.</li>
@@ -53,13 +57,13 @@
 <h2>Limiti onesti, prima dell'acquisto</h2>
 <ul>
 <li>Il modulo <strong>non versa</strong> i contributi e non sostituisce gli adempimenti verso la Fondazione ENASARCO: calcola importi e distinte.</li>
-<li>Non è <strong>consulenza fiscale o del lavoro</strong>: i parametri 2026 sono impostati, la verifica finale spetta al tuo consulente.</li>
+<li>Non è <strong>consulenza fiscale o del lavoro</strong>: i parametri sono impostati e modificabili, la verifica finale spetta al tuo consulente.</li>
 <li>Calcola sulle provvigioni registrate in Odoo: se una provvigione non è nel gestionale, non è nel calcolo.</li>
 </ul>
 
 <h2>Domande frequenti</h2>
-<h3>Quali sono i massimali ENASARCO 2026?</h3>
-<p>45.717 € per il monomandatario e 30.478 € per il plurimandatario; minimali 1.026 € e 515 €. Verifica sempre i valori vigenti sulle fonti ufficiali.</p>
+<h3>Quali sono i massimali ENASARCO 2027?</h3>
+<p>Al 1° gennaio 2027 non risultano ancora pubblicati: negli anni scorsi sono usciti a febbraio. I valori 2026, da usare per il quarto trimestre 2026, sono 45.717 € per il monomandatario e 30.478 € per il plurimandatario; minimali 1.026 € e 515 €. Verifica sempre i valori vigenti sulle fonti ufficiali.</p>
 <h3>Gli scaglioni FIRR sono quelli giusti per il mio AEC?</h3>
 <p>Il modulo include gli AEC principali con le soglie aggiornate, commercio/artigianato 2026 comprese, applicati scegliendo l'accordo sull'agente. I parametri restano modificabili.</p>
 <h3>Funziona con monomandatari e plurimandatari?</h3>
